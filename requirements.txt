@@ -1,0 +1,15 @@
+pandas
+SQLAlchemy
+requests
+duckdb
+simhash
+deep-translator
+beautifulsoup4
+regex
+Pillow
+fastmcp
+starlette
+pyodbc
+markdownify 
+openpyxl
+language-tool-python
